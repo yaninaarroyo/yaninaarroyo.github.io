@@ -1,6 +1,6 @@
-﻿# Terapia Ecuestre
+# Terapia Ecuestre
 
-Pagina de Terapia Ecuestre (Yanina Arroyo): https://nicotacon.github.io/terapia-ecuestre/
+Pagina de Terapia Ecuestre (Yanina Arroyo): https://yaninaarroyo.github.io/
 
 - index.html: la pagina (diseno A, Pradera). Es la unica que se indexa en Google.
 - pradera.html: redirige a la principal (link viejo).
