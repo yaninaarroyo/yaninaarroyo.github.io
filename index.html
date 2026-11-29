@@ -190,6 +190,14 @@ a{color:#3E5B3A}a:hover{color:#2B2A22}
 .bprice strong{font:400 28px/1.15 Fraunces,serif;color:#2B2A22}
 .bbtn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid #3E5B3A;background:#3E5B3A;color:#FBF8F1}
 .bbtn.ghost{background:transparent;color:#3E5B3A}
+.bsaga{display:flex;gap:40px;align-items:center;background:#FBF8F1;border:2px solid #B5653A;border-radius:32px;padding:32px 36px}
+.bsaga-covers{flex:0 0 auto;display:flex}
+.bsaga-covers span{display:block;width:170px;aspect-ratio:4/5;border-radius:20px;padding:14px;box-sizing:border-box;box-shadow:0 10px 30px rgba(43,42,34,.18)}
+.bsaga-covers span:first-child{transform:rotate(-5deg)}.bsaga-covers span+span{margin-left:-40px;transform:rotate(5deg) translateY(10px)}
+.bsaga-covers img{width:100%;height:100%;object-fit:contain;display:block}
+.bsaga-body{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:12px}
+.bsave{display:inline-block;margin-left:10px;padding:3px 10px;border-radius:999px;background:#F4E1D2;color:#9A4E25;font:600 13px Inter,sans-serif;vertical-align:middle}
+@media (max-width:760px){.bsaga{flex-direction:column;align-items:stretch;padding:26px 22px}.bsaga-covers{justify-content:center;padding:6px 0 12px}.bsaga-covers span{width:140px}}
 .bother{align-self:flex-start;font:600 14px Inter,sans-serif;color:#3E5B3A;text-decoration:underline;text-underline-offset:3px}
 .lbnav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:#F6F1E7;color:#2B2A22;cursor:pointer;font:600 22px var(--sans)}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
@@ -359,7 +367,7 @@ Terapia Ecuestre</a>
 <p style="margin: 0; text-transform: uppercase; letter-spacing: .24em; font-size: 13px; font-weight: 600; color: #B5653A">Bitácoras</p>
 <h2 style="margin: 0; font-family: Fraunces, serif; font-weight: 300; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.02">Conectar <em style="color: #B5653A">cuerpo, alma y mente</em></h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4A4838">Dos bitácoras creadas por Yanina Arroyo para acompañar tu recorrido personal: un lugar donde escribir, registrar lo que sentís y escucharte, de la mano de la energía del caballo.</p>
-<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4A4838">Elegí la tuya: <strong>Caballo de Agua</strong> para aprender a fluir, o <strong>Caballo de Fuego</strong> para encender tu fuerza interior.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4A4838">Elegí la tuya: <strong>Caballo de Agua</strong> para aprender a fluir, o <strong>Caballo de Fuego</strong> para encender tu fuerza interior. O llevate las dos con la promo de la saga completa.</p>
 <p style="margin: 0; font-size: 14px; color: #6B6754">Desde Argentina las pedís acá mismo y te las enviamos a tu casa. Desde España, tocá “Solicitar pago”.</p>
 </div>
 <div class="rv" style="flex: 0 0 auto; width: min(360px, 100%); aspect-ratio: 3 / 4; border-radius: 28px; overflow: hidden; background: #2B2A22">
@@ -385,6 +393,18 @@ Terapia Ecuestre</a>
 </template>
 </div>
 
+<div class="rv bsaga">
+<div class="bsaga-covers"><template data-for list="{{sagaCovers}}" as="c"><span style="{{c.style}}"><img src="{{c.src}}" alt="{{c.alt}}" loading="lazy"></span></template></div>
+<div class="bsaga-body">
+<p style="margin: 0; text-transform: uppercase; letter-spacing: .2em; font-size: 12px; font-weight: 600; color: #B5653A">Promo · Saga completa</p>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: clamp(28px, 3vw, 38px); line-height: 1.1">Las dos bitácoras juntas</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A4838">Agua y Fuego forman una saga para recorrer un circuito personalizado de crecimiento personal durante 2027. Ideal para regalar en estas fiestas.</p>
+<div class="bprice"><div><small>Argentina · las dos</small><strong>{{sagaPrecio}}</strong><span class="bsave">Ahorrás {{sagaAhorro}}</span></div><a class="bbtn" href="#pedido" onClick="{{sagaBuy}}">Comprar la saga</a></div>
+<div class="bprice"><div><small>España</small><span style="font-size: 15px; color: #4A4838">Consultá el precio con Mariana</span></div><a class="bbtn ghost" href="{{sagaEspUrl}}" target="_blank" rel="noopener">Solicitar pago</a></div>
+<a class="bother" href="{{sagaOtrosUrl}}" target="_blank" rel="noopener">Solicitar otros medios de pago</a>
+</div>
+</div>
+
 <div id="pedido" class="rz rz-card rv" style="scroll-margin-top: 24px; font-family: var(--sans); color: var(--ink)">
 <div class="oc">
 <div style="display: flex; flex-direction: column; gap: 14px">
@@ -400,7 +420,7 @@ Terapia Ecuestre</a>
 <template data-if value="{{oIs1}}" hint-placeholder-val="{{ true }}">
 <form onSubmit="{{oSubmit}}" novalidate class="oc">
 <div class="fz"><span class="rz-lab">¿Qué querés pedir?</span>
-<div class="tchoose t3" role="radiogroup" aria-label="Producto">
+<div class="tchoose" role="radiogroup" aria-label="Producto">
 <template data-for list="{{oProds}}" as="p"><button type="button" role="radio" class="{{p.cls}}" aria-checked="{{p.on}}" onClick="{{p.pick}}"><span>{{p.nombre}}</span><small>{{p.precioTxt}}</small></button></template>
 </div>
 </div>
@@ -892,7 +912,8 @@ const FEATURED=[['855e6a4bb648555cf414404a3b002f60','50% 35%','Dos mujeres sonri
 const PRODUCTOS={
   oraculo:{nombre:'Oráculo Almas al Galope', item:'un oráculo Almas al Galope', corto:'el oráculo', precio:80000, mpLink:'https://mpago.la/1uZdToH', pref:'AG'},
   agua:{nombre:'Bitácora Caballo de Agua', item:'la Bitácora Caballo de Agua', corto:'la bitácora', precio:150000, mpLink:'', pref:'BA'},
-  fuego:{nombre:'Bitácora Caballo de Fuego', item:'la Bitácora Caballo de Fuego', corto:'la bitácora', precio:150000, mpLink:'', pref:'BF'}
+  fuego:{nombre:'Bitácora Caballo de Fuego', item:'la Bitácora Caballo de Fuego', corto:'la bitácora', precio:150000, mpLink:'', pref:'BF'},
+  saga:{nombre:'Saga completa (las dos bitácoras)', item:'la saga completa (Bitácora Caballo de Agua + Bitácora Caballo de Fuego)', corto:'las bitácoras', precio:250000, mpLink:'', pref:'BS'}
 };
 const YANI_WA='5492664016300';
 // Bitácoras: precio en España (euros) se pide a Mariana por WhatsApp.
@@ -1029,6 +1050,12 @@ class Component extends DCLogic {
       oWasPaid: !!o.pagado, oWasAsk: !o.pagado,
       oProds: Object.keys(PRODUCTOS).map((k)=>({ nombre:PRODUCTOS[k].nombre, precioTxt:pesos(PRODUCTOS[k].precio)+' + envío', cls:k===pk?'on':'', on:k===pk?'true':'false', pick:()=>{ setO({prod:k,code:''},{oError:''}); } })),
       pickOraculo: (e)=>this.pickProd('oraculo',e),
+      sagaPrecio: pesos(PRODUCTOS.saga.precio),
+      sagaAhorro: pesos(PRODUCTOS.agua.precio+PRODUCTOS.fuego.precio-PRODUCTOS.saga.precio),
+      sagaCovers: BITACORAS.map((b)=>({ src:blob(b.cover), alt:b.alt, style:'background:'+b.bg })),
+      sagaBuy: (e)=>this.pickProd('saga',e),
+      sagaEspUrl: wa(CONTACTOS.mariana.numero,'Hola Mariana! Quiero comprar la saga completa (las dos bitácoras, Caballo de Agua y Caballo de Fuego) desde España. ¿Cuánto sale y cómo hago el pago?'),
+      sagaOtrosUrl: wa(YANI_WA,'Hola Yani! Quiero comprar la saga completa (las dos bitácoras). ¿Puedo pagarla con otro medio de pago (Bizum, Mercado Pago o transferencia bancaria)?'),
       bitacoras: BITACORAS.map((b)=>{
         const P2=PRODUCTOS[b.id]; const src=blob(b.cover);
         return Object.assign({},b,{
