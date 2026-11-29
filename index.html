@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <title>Terapia Ecuestre &middot; Yanina Arroyo | Encuentros con caballos en la naturaleza</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Terapia ecuestre con Yanina Arroyo: encuentros con caballos en la naturaleza para reconectar con el cuerpo, las emociones y la calma. Talleres, reservas por WhatsApp y el or&aacute;culo Almas al Galope.">
+<meta name="description" content="Terapia ecuestre con Yanina Arroyo: encuentros con caballos en la naturaleza para reconectar con el cuerpo, las emociones y la calma. Talleres, reservas por WhatsApp, el or&aacute;culo Almas al Galope y las bit&aacute;coras Caballo de Agua y Caballo de Fuego.">
 <link rel="canonical" href="https://yaninaarroyo.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="Terapia Ecuestre">
 <meta property="og:title" content="Terapia Ecuestre &middot; Yanina Arroyo | Encuentros con caballos en la naturaleza">
-<meta property="og:description" content="Terapia ecuestre con Yanina Arroyo: encuentros con caballos en la naturaleza para reconectar con el cuerpo, las emociones y la calma. Talleres, reservas por WhatsApp y el or&aacute;culo Almas al Galope.">
+<meta property="og:description" content="Terapia ecuestre con Yanina Arroyo: encuentros con caballos en la naturaleza para reconectar con el cuerpo, las emociones y la calma. Talleres, reservas por WhatsApp, el or&aacute;culo Almas al Galope y las bit&aacute;coras Caballo de Agua y Caballo de Fuego.">
 <meta property="og:url" content="https://yaninaarroyo.github.io/">
 <meta property="og:image" content="https://yaninaarroyo.github.io/media/portada-compartir.jpg">
 <meta property="og:image:width" content="1200">
@@ -178,6 +178,19 @@ a{color:#3E5B3A}a:hover{color:#2B2A22}
 .tchoose button small{font-weight:500;font-size:13px;color:var(--muted)}
 .tchoose button:before{content:'';position:absolute;left:18px;top:18px;width:18px;height:18px;border-radius:50%;border:2px solid var(--line);box-sizing:border-box}
 .tchoose button.on{border-color:var(--accent);background:var(--soft)}.tchoose button.on:before{border:6px solid var(--accent)}
+.tchoose.t3{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:820px){.tchoose.t3{grid-template-columns:1fr}}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.bcard{background:#FBF8F1;border:1px solid #E4D9C3;border-radius:32px;overflow:hidden;display:flex;flex-direction:column}
+.bcover{display:block;width:100%;aspect-ratio:5/4;border:0;padding:22px;margin:0;cursor:zoom-in;box-sizing:border-box}
+.bcover img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.bcover:hover img{transform:scale(1.03) rotate(-1deg)}
+.bbody{padding:26px 28px 30px;display:flex;flex-direction:column;gap:14px;flex:1}
+.bprice{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 0;border-top:1px solid #E4D9C3}
+.bprice small{display:block;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8A836C}
+.bprice strong{font:400 28px/1.15 Fraunces,serif;color:#2B2A22}
+.bbtn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid #3E5B3A;background:#3E5B3A;color:#FBF8F1}
+.bbtn.ghost{background:transparent;color:#3E5B3A}
+.bother{align-self:flex-start;font:600 14px Inter,sans-serif;color:#3E5B3A;text-decoration:underline;text-underline-offset:3px}
 .lbnav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:#F6F1E7;color:#2B2A22;cursor:pointer;font:600 22px var(--sans)}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion: reduce){.hz-bob,.hz-ear,.hz-eye,.rz-h1,.rz-h2,.rz-shoe{animation:none !important}.fz-peek .hz{transition:none}}
@@ -195,6 +208,7 @@ Terapia Ecuestre</a>
 <a href="#propuestas" style="color: #2B2A22; text-decoration: none">Propuestas</a>
 <a href="#yani" style="color: #2B2A22; text-decoration: none">Quién soy</a>
 <a href="#oraculo" style="color: #2B2A22; text-decoration: none">Oráculo</a>
+<a href="#bitacoras" style="color: #2B2A22; text-decoration: none">Bitácoras</a>
 <a href="#videos" style="color: #2B2A22; text-decoration: none">Videos</a>
 <a href="#galeria" style="color: #2B2A22; text-decoration: none">Galería</a>
 </div>
@@ -321,8 +335,8 @@ Terapia Ecuestre</a>
 <p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4A4838">Un oráculo inspirado en la sabiduría de los caballos, creado por Yanina Arroyo desde su conexión profunda con ellos.</p>
 <p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4A4838">Cada carta es un mensaje que guía, ordena y te invita a escucharte más profundo.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center; padding-top: 6px">
-<a class="btn" href="#pedido" style="background: #B5653A; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Quiero mi oráculo</a>
-<span style="font-family: Fraunces, serif; font-size: 30px; color: #2B2A22">{{oPrecio}}</span>
+<a class="btn" href="#pedido" onClick="{{pickOraculo}}" style="background: #B5653A; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Quiero mi oráculo</a>
+<span style="font-family: Fraunces, serif; font-size: 30px; color: #2B2A22">{{oraculoPrecio}}</span>
 </div>
 <p style="margin: 0; font-size: 14px; color: #6B6754">Te lo enviamos a tu casa. Completás tus datos, pagás con Mercado Pago y le avisás a Yani por WhatsApp. El envío se paga aparte.</p>
 </div>
@@ -336,10 +350,46 @@ Terapia Ecuestre</a>
 <div class="rv lift" style="aspect-ratio: 4 / 5; border-radius: 24px; overflow: hidden; background: #EFE7D6"><video ref="{{autoRef}}" src="media/a543e7dd80b06c0de0b3e8598d4437a3.mp4" muted loop playsInline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block"></video></div>
 </div>
 
+</section>
+
+<section id="bitacoras" style="background: #EFE7D6; padding: 120px 0">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 56px">
+<div class="split" style="display: flex; gap: 64px; align-items: center">
+<div class="rv" style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; text-transform: uppercase; letter-spacing: .24em; font-size: 13px; font-weight: 600; color: #B5653A">Bitácoras</p>
+<h2 style="margin: 0; font-family: Fraunces, serif; font-weight: 300; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.02">Conectar <em style="color: #B5653A">cuerpo, alma y mente</em></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4A4838">Dos bitácoras creadas por Yanina Arroyo para acompañar tu recorrido personal: un lugar donde escribir, registrar lo que sentís y escucharte, de la mano de la energía del caballo.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #4A4838">Elegí la tuya: <strong>Caballo de Agua</strong> para aprender a fluir, o <strong>Caballo de Fuego</strong> para encender tu fuerza interior.</p>
+<p style="margin: 0; font-size: 14px; color: #6B6754">Desde Argentina las pedís acá mismo y te las enviamos a tu casa. Desde España, tocá “Solicitar pago”.</p>
+</div>
+<div class="rv" style="flex: 0 0 auto; width: min(360px, 100%); aspect-ratio: 3 / 4; border-radius: 28px; overflow: hidden; background: #2B2A22">
+<video ref="{{autoRef}}" src="media/087a349a63b53495602a769918d29a2e.mp4" muted loop playsInline preload="metadata" aria-label="Video hojeando la Bitácora Caballo de Fuego" style="width: 100%; height: 100%; object-fit: cover; display: block"></video>
+</div>
+</div>
+<div class="bgrid">
+<template data-for list="{{bitacoras}}" as="b">
+<article class="rv lift bcard">
+<button type="button" class="bcover" style="{{b.coverBg}}" onClick="{{b.open}}" aria-label="{{b.zoomLabel}}"><img src="{{b.cover}}" alt="{{b.alt}}" loading="lazy"></button>
+<div class="bbody">
+<p style="margin: 0; text-transform: uppercase; letter-spacing: .2em; font-size: 12px; font-weight: 600; color: #8A836C">Bitácora</p>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-weight: 400; font-size: 34px; line-height: 1.1">{{b.titulo}}</h3>
+<p style="margin: 0 0 6px; font-size: 16px; line-height: 1.7; color: #4A4838">{{b.desc}}</p>
+<div class="bprice"><div><small>Argentina</small><strong>{{b.ars}}</strong></div><a class="bbtn" href="#pedido" onClick="{{b.buy}}">Comprar</a></div>
+<div class="bprice"><div><small>España</small><strong>{{b.eur}}</strong></div><a class="bbtn ghost" href="{{b.espUrl}}" target="_blank" rel="noopener">Solicitar pago</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid #E4D9C3">
+<a class="bother" href="{{b.otrosUrl}}" target="_blank" rel="noopener">Solicitar otros medios de pago</a>
+<span style="font-size: 13px; color: #6B6754">Bizum · Mercado Pago · Transferencia bancaria</span>
+</div>
+</div>
+</article>
+</template>
+</div>
+
 <div id="pedido" class="rz rz-card rv" style="scroll-margin-top: 24px; font-family: var(--sans); color: var(--ink)">
 <div class="oc">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-family: var(--serif); font-weight: var(--hw); font-size: clamp(28px, 3vw, 40px); line-height: 1.1">Pedí tu oráculo</h3>
+<h3 style="margin: 0; font-family: var(--serif); font-weight: var(--hw); font-size: clamp(28px, 3vw, 40px); line-height: 1.1">Hacé tu pedido</h3>
+<p style="margin: 0; font-size: 15px; color: var(--muted)">Oráculo y bitácoras, con envío dentro de Argentina.</p>
 <div class="osteps">
 <span class="{{oS1c}}"><b>1</b>Datos de envío</span>
 <span class="{{oS2c}}"><b>2</b>Pago</span>
@@ -349,6 +399,11 @@ Terapia Ecuestre</a>
 
 <template data-if value="{{oIs1}}" hint-placeholder-val="{{ true }}">
 <form onSubmit="{{oSubmit}}" novalidate class="oc">
+<div class="fz"><span class="rz-lab">¿Qué querés pedir?</span>
+<div class="tchoose t3" role="radiogroup" aria-label="Producto">
+<template data-for list="{{oProds}}" as="p"><button type="button" role="radio" class="{{p.cls}}" aria-checked="{{p.on}}" onClick="{{p.pick}}"><span>{{p.nombre}}</span><small>{{p.precioTxt}}</small></button></template>
+</div>
+</div>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">Completá a dónde te lo mandamos. Los datos tienen que ser de quien lo recibe.</p>
 <div class="rz-grid" style="gap: 22px">
 <label class="fz" style="grid-column: 1 / -1"><span class="rz-lab">Nombre y apellido</span><input class="rz-in" name="nombre" type="text" autocomplete="name" placeholder="Como figura en el DNI" value="{{o.nombre}}"></label>
@@ -358,7 +413,7 @@ Terapia Ecuestre</a>
 <label class="fz"><span class="rz-lab">Localidad</span><input class="rz-in" name="localidad" type="text" autocomplete="address-level2" placeholder="Ciudad o pueblo" value="{{o.localidad}}"></label>
 <label class="fz"><span class="rz-lab">Provincia</span><select class="rz-in" name="provincia" autocomplete="address-level1" value="{{o.provincia}}"><option value="">Elegí tu provincia</option><template data-for list="{{oProvincias}}" as="p"><option value="{{p}}">{{p}}</option></template></select></label>
 <label class="fz"><span class="rz-lab">Código postal</span><input class="rz-in" name="cp" type="text" autocomplete="postal-code" maxlength="8" placeholder="Ej: 5700" value="{{o.cp}}"></label>
-<div class="fz" style="justify-content: flex-end"><span class="rz-help">¿Querés más de un oráculo? Hacé un pedido por cada uno o escribile a Yani.</span></div>
+<div class="fz" style="justify-content: flex-end"><span class="rz-help">¿Querés más de uno? Hacé un pedido por cada uno o escribile a Yani.</span></div>
 </div>
 <template data-if value="{{oHasError}}" hint-placeholder-val="{{ false }}">
 <p role="alert" style="margin: 0; padding: 14px 18px; border-radius: var(--r); background: rgba(192,80,50,.12); border: 1.5px solid rgba(192,80,50,.45); color: var(--ink); font-size: 15px; line-height: 1.5">{{oError}}</p>
@@ -376,23 +431,39 @@ Terapia Ecuestre</a>
 <div style="display: flex; flex-direction: column; gap: 4px; min-width: 0"><span class="rz-help">Envío a</span><strong style="font-size: 16px; line-height: 1.5">{{oEnvioTxt}}</strong></div>
 <button class="olink" type="button" onClick="{{oEdit}}">Cambiar datos</button>
 </div>
+<template data-if value="{{oHasMp}}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; flex-direction: column; gap: 6px">
-<span class="rz-lab">Ingresá al link para pagar</span>
+<span class="rz-lab">Ingresá al link para pagar · {{oProdNombre}}</span>
 <span style="font-family: var(--serif); font-size: clamp(40px, 5vw, 56px); line-height: 1.05; color: var(--accent)">{{oPrecio}}</span>
 <span class="rz-help">Con tarjeta de crédito, débito, dinero en Mercado Pago o en efectivo (Pago Fácil / Rapipago).</span>
 </div>
 <a class="rz-send" href="{{oMpLink}}" target="_blank" rel="noopener" style="align-self: flex-start; text-decoration: none; background: #009EE3">Pagar con Mercado Pago</a>
+</template>
+<template data-if value="{{oNoMp}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span class="rz-lab">{{oProdNombre}}</span>
+<span style="font-family: var(--serif); font-size: clamp(40px, 5vw, 56px); line-height: 1.05; color: var(--accent)">{{oPrecio}}</span>
+<span class="rz-help">Mandale tu pedido a Yani por WhatsApp y te pasa cómo pagar (Mercado Pago o transferencia).</span>
+</div>
+</template>
 <p role="note" style="margin: 0; padding: 14px 18px; border-radius: var(--r); background: var(--soft); border: 1.5px solid var(--line); font-size: 15px; line-height: 1.55; color: var(--ink)"><strong>El pago no incluye el envío.</strong> El costo del envío lo coordinás con Yani por WhatsApp.</p>
+<template data-if value="{{oHasMp}}" hint-placeholder-val="{{ true }}">
 <div class="rz-grid" style="gap: 18px">
 <label class="fz" style="grid-column: 1 / -1"><span class="rz-lab">¿A nombre de quién salió el pago?</span><input class="rz-in" name="pagador" type="text" placeholder="Nombre de la cuenta que pagó" value="{{o.pagador}}"><span class="rz-help">Así Yani encuentra tu pago más rápido. Si pagó otra persona, poné su nombre.</span></label>
 </div>
 <label class="ocheck"><input type="checkbox" name="pagado"><span>Ya pagué <strong>{{oPrecio}}</strong> en Mercado Pago</span></label>
+</template>
 <template data-if value="{{oHasError}}" hint-placeholder-val="{{ false }}">
 <p role="alert" style="margin: 0; padding: 14px 18px; border-radius: var(--r); background: rgba(192,80,50,.12); border: 1.5px solid rgba(192,80,50,.45); color: var(--ink); font-size: 15px; line-height: 1.5">{{oError}}</p>
 </template>
 <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between">
 <p style="margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); max-width: 420px">Al tocar el botón se abre el chat con Yani con tu pedido ya escrito.</p>
+<template data-if value="{{oHasMp}}" hint-placeholder-val="{{ true }}">
 <button class="rz-send" type="button" onClick="{{oPaid}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"></path></svg>Ya pagué · Avisar a Yani</button>
+</template>
+<template data-if value="{{oNoMp}}" hint-placeholder-val="{{ false }}">
+<button class="rz-send" type="button" onClick="{{oAsk}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"></path></svg>Enviar pedido a Yani</button>
+</template>
 </div>
 </form>
 </template>
@@ -400,7 +471,12 @@ Terapia Ecuestre</a>
 <template data-if value="{{oIs3}}" hint-placeholder-val="{{ false }}">
 <div class="oc" style="align-items: center; text-align: center">
 <h4 style="margin: 0; font-family: var(--serif); font-weight: var(--hw); font-size: clamp(28px, 3vw, 40px); line-height: 1.1">¡Gracias, {{oFirstName}}!</h4>
-<p style="margin: 0; max-width: 540px; font-size: 17px; line-height: 1.7; color: var(--muted)">Mandale el mensaje a Yani por WhatsApp y <strong style="color: var(--ink)">adjuntá la captura del comprobante</strong>. Con eso confirma tu pago y te despacha el oráculo.</p>
+<template data-if value="{{oWasPaid}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; max-width: 540px; font-size: 17px; line-height: 1.7; color: var(--muted)">Mandale el mensaje a Yani por WhatsApp y <strong style="color: var(--ink)">adjuntá la captura del comprobante</strong>. Con eso confirma tu pago y te despacha {{oProdCorto}}.</p>
+</template>
+<template data-if value="{{oWasAsk}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; max-width: 540px; font-size: 17px; line-height: 1.7; color: var(--muted)">Mandale el mensaje a Yani por WhatsApp. <strong style="color: var(--ink)">Ella te responde con los datos para pagar</strong> y el costo del envío.</p>
+</template>
 <div style="width: 100%; max-width: 560px; box-sizing: border-box; text-align: left; background: var(--soft); border: 1.5px dashed var(--line); border-radius: var(--r); padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted)">Si WhatsApp no se abre, copiá este mensaje y mandáselo a Yani al <strong style="color: var(--ink)">+54 9 2664 01-6300</strong>:</p>
 <pre style="margin: 0; white-space: pre-wrap; word-break: break-word; font: 14px/1.6 var(--sans); color: var(--ink)">{{oWaText}}</pre>
@@ -412,6 +488,7 @@ Terapia Ecuestre</a>
 </div>
 </div>
 </template>
+</div>
 </div>
 </div>
 </section>
@@ -810,12 +887,28 @@ const TALLERES=TALLERES_ALL.filter((t)=>{ try{ return new Date(t.hasta+'T23:59:5
 const CONTACTOS={yani:{nombre:'Yani',numero:'5492664016300',tel:'+54 9 2664 01-6300'},mariana:{nombre:'Mariana',numero:'34623513822',tel:'+34 623 51 38 22'}};
 // Galería: las 5 fotos que se ven primero (id, encuadre)
 const FEATURED=[['855e6a4bb648555cf414404a3b002f60','50% 35%','Dos mujeres sonriendo junto a un caballo'],['37d608707b23ee31daaa0213b83ed067','50% 35%','Retrato de un caballo entre los árboles'],['613c817b24a3b8ea0323449468b12d0d','50% 30%','Yani sonriendo junto a un caballo blanco'],['e975a3defdf8181c9b41723d5c2f00b7','35% 30%','Mujer acariciando a un caballo que la busca con el hocico'],['410ee1980925ecbd8ef6e5bd22c00793','55% 50%','Mujer arrodillada junto a una yegua y su potrillo']];
-// Oráculo: se paga con el link de Mercado Pago (un oráculo, $80.000, sin envío).
-const ORACULO={precio:80000, mpLink:'https://mpago.la/1uZdToH', numero:'5492664016300'};
+// Productos que se piden con envío dentro de Argentina. Precio en pesos, sin envío.
+// mpLink = link de Mercado Pago. Si está vacío (''), el pedido se manda a Yani y ella pasa cómo pagar.
+const PRODUCTOS={
+  oraculo:{nombre:'Oráculo Almas al Galope', item:'un oráculo Almas al Galope', corto:'el oráculo', precio:80000, mpLink:'https://mpago.la/1uZdToH', pref:'AG'},
+  agua:{nombre:'Bitácora Caballo de Agua', item:'la Bitácora Caballo de Agua', corto:'la bitácora', precio:150000, mpLink:'', pref:'BA'},
+  fuego:{nombre:'Bitácora Caballo de Fuego', item:'la Bitácora Caballo de Fuego', corto:'la bitácora', precio:150000, mpLink:'', pref:'BF'}
+};
+const YANI_WA='5492664016300';
+// Bitácoras: precio en España (euros) se pide a Mariana por WhatsApp.
+const BITACORAS=[
+  {id:'agua', titulo:'Caballo de Agua', eur:150, cover:'402904eb4b69d7fed5e23b4803c968e3', bg:'#79BCB5', alt:'Tapa de la Bitácora Caballo de Agua: una mujer abrazada a un caballo entre olas',
+   desc:'Un regalo para aprender a fluir. Explorá tus emociones, escuchá tu intuición y abrí espacio a nuevas posibilidades a través de un recorrido personal de autoconocimiento.'},
+  {id:'fuego', titulo:'Caballo de Fuego', eur:150, cover:'745c0e5a81e5829e14b0aa10440ec608', bg:'#F37C22', alt:'Tapa de la Bitácora Caballo de Fuego: caballos ilustrados en tonos naranjas',
+   desc:'Encendé tu fuerza interior. Una invitación a conectar con tu creatividad, reconocer tus deseos y transformar tus intenciones en acciones conscientes.'}
+];
+const blob=(id)=>'media/'+id+'.jpg';
+const wa=(num,text)=>'https://wa.me/'+num+'?text='+encodeURIComponent(text);
 const PROVINCIAS=['Buenos Aires','CABA','Catamarca','Chaco','Chubut','Córdoba','Corrientes','Entre Ríos','Formosa','Jujuy','La Pampa','La Rioja','Mendoza','Misiones','Neuquén','Río Negro','Salta','San Juan','San Luis','Santa Cruz','Santa Fe','Santiago del Estero','Tierra del Fuego','Tucumán'];
 const O_KEY='almas-al-galope-pedido';
 const pesos=(n)=>'$ '+Number(n).toLocaleString('es-AR');
-const O_EMPTY={nombre:'',dni:'',cantidad:'1',direccion:'',localidad:'',provincia:'',cp:'',pagador:'',code:''};
+const O_EMPTY={prod:'oraculo',nombre:'',dni:'',cantidad:'1',direccion:'',localidad:'',provincia:'',cp:'',pagador:'',code:'',pagado:false};
+const prodOf=(o)=>PRODUCTOS[o&&o.prod]||PRODUCTOS.oraculo;
 class Component extends DCLogic {
   constructor(props){
     super(props);
@@ -852,7 +945,23 @@ class Component extends DCLogic {
   }
   goPedido(){ setTimeout(()=>{ const el=document.getElementById('pedido'); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); },60); }
   oMessage(o){
-    return ['Hola Yani! Soy '+o.nombre+' (DNI '+o.dni+').','Ya pagué un oráculo Almas al Galope por Mercado Pago.','','Pedido: '+o.code,'Pagado: '+pesos(ORACULO.precio)+' (sin envío)','Pago a nombre de: '+o.pagador,'','Enviar a:','Nombre: '+o.nombre,'DNI: '+o.dni,'Dirección: '+o.direccion,'Localidad: '+o.localidad+', '+o.provincia,'Código postal: '+o.cp,'','Te mando el comprobante del pago. ¿Cuánto sale el envío?'].join('\n');
+    const P=prodOf(o);
+    const envio=['Enviar a:','Nombre: '+o.nombre,'DNI: '+o.dni,'Dirección: '+o.direccion,'Localidad: '+o.localidad+', '+o.provincia,'Código postal: '+o.cp];
+    if(o.pagado){
+      return ['Hola Yani! Soy '+o.nombre+' (DNI '+o.dni+').','Ya pagué '+P.item+' por Mercado Pago.','','Pedido: '+o.code,'Producto: '+P.nombre,'Pagado: '+pesos(P.precio)+' (sin envío)','Pago a nombre de: '+o.pagador,''].concat(envio,['','Te mando el comprobante del pago. ¿Cuánto sale el envío?']).join('\n');
+    }
+    return ['Hola Yani! Soy '+o.nombre+' (DNI '+o.dni+').','Quiero comprar '+P.item+' ('+pesos(P.precio)+').','','Pedido: '+o.code,'Producto: '+P.nombre,''].concat(envio,['','¿Cómo te pago? ¿Cuánto sale el envío?']).join('\n');
+  }
+  pickProd(k,e){
+    if(e&&e.preventDefault) e.preventDefault();
+    const o=Object.assign({},this.state.o,{prod:k,code:'',pagado:false});
+    this.setState({o:o,oStep:1,oError:'',oWaText:'',oWaUrl:''}); this.oSave(null); this.goPedido();
+  }
+  oSend(no){
+    const text=this.oMessage(no); const url=wa(YANI_WA,text);
+    try{ window.open(url,'_blank','noopener'); }catch(err){}
+    this.setState({o:no,oStep:3,oError:'',oWaText:text,oWaUrl:url});
+    this.oSave({oStep:3,o:no,oWaText:text,oWaUrl:url}); this.goPedido();
   }
   observer(){
     if(!this._io){
@@ -896,6 +1005,7 @@ class Component extends DCLogic {
     const featured=FEATURED.map(([id,pos,alt])=>({ src:'media/'+id+'.jpg', alt:alt, style:'width:100%;height:100%;object-fit:cover;display:block;object-position:'+pos, open:()=>this.setState({lightbox:'media/'+id+'.jpg'}) }));
     const rest=PHOTO_IDS.filter((id)=>featIds.indexOf(id)<0).map((id)=>({ src:'media/'+id+'.jpg', open:()=>this.setState({lightbox:'media/'+id+'.jpg'}) }));
     const st=this.state, o=st.o, qty=st.oQty||1, step=st.oStep;
+    const pk=PRODUCTOS[o.prod]?o.prod:'oraculo', P=PRODUCTOS[pk];
     const sc=(n)=>'ostep'+(step===n?' on':(step>n?' ok':''));
     const setO=(patch,extra)=>{ const no=Object.assign({},this.state.o,patch); this.setState(Object.assign({o:no},extra||{})); return no; };
     return {
@@ -911,8 +1021,25 @@ class Component extends DCLogic {
       moreLabel: st.showAll?'Ocultar fotos':'Ver todas las fotos ('+PHOTO_IDS.length+')',
       toggleAll: ()=>{ const was=this.state.showAll; this.setState({showAll:!was}); if(was){ const g=document.getElementById('galeria'); if(g) g.scrollIntoView({behavior:'smooth'}); } },
       o: o,
-      oPrecio: pesos(ORACULO.precio),
-      oTotalTxt: pesos(ORACULO.precio*qty),
+      oPrecio: pesos(P.precio),
+      oTotalTxt: pesos(P.precio*qty),
+      oraculoPrecio: pesos(PRODUCTOS.oraculo.precio),
+      oProdNombre: P.nombre, oProdCorto: P.corto,
+      oHasMp: !!P.mpLink, oNoMp: !P.mpLink,
+      oWasPaid: !!o.pagado, oWasAsk: !o.pagado,
+      oProds: Object.keys(PRODUCTOS).map((k)=>({ nombre:PRODUCTOS[k].nombre, precioTxt:pesos(PRODUCTOS[k].precio)+' + envío', cls:k===pk?'on':'', on:k===pk?'true':'false', pick:()=>{ setO({prod:k,code:''},{oError:''}); } })),
+      pickOraculo: (e)=>this.pickProd('oraculo',e),
+      bitacoras: BITACORAS.map((b)=>{
+        const P2=PRODUCTOS[b.id]; const src=blob(b.cover);
+        return Object.assign({},b,{
+          cover:src, coverBg:'background:'+b.bg, ars:pesos(P2.precio), eur:b.eur+' €',
+          zoomLabel:'Ver la tapa de la '+P2.nombre+' en grande',
+          open:()=>this.setState({lightbox:src,lbList:BITACORAS.map((x)=>blob(x.cover))}),
+          buy:(e)=>this.pickProd(b.id,e),
+          espUrl:wa(CONTACTOS.mariana.numero,'Hola Mariana! Quiero comprar la '+P2.nombre+' desde España ('+b.eur+' €). ¿Cómo hago el pago?'),
+          otrosUrl:wa(YANI_WA,'Hola Yani! Quiero comprar la '+P2.nombre+'. ¿Puedo pagarla con otro medio de pago (Bizum, Mercado Pago o transferencia bancaria)?')
+        });
+      }),
       oCantidades: [1,2,3,4,5].map((n)=>({v:String(n),t:n===1?'1 oráculo':n+' oráculos'})),
       oProvincias: PROVINCIAS,
       oIs1: step===1, oIs2: step===2, oIs3: step===3,
@@ -920,7 +1047,7 @@ class Component extends DCLogic {
       oHasError: !!st.oError, oError: st.oError,
       oQty: (e)=>this.setState({oQty:Number(e.target.value)||1}),
       oEnvioTxt: o.nombre+' (DNI '+o.dni+') · '+o.direccion+', '+o.localidad+', '+o.provincia+' · CP '+o.cp+' · Pedido '+o.code,
-      oMpLink: ORACULO.mpLink,
+      oMpLink: P.mpLink||'#pedido',
       oCopyMsg: ()=>this.copy(st.oWaText,'msg'), oCopyMsgLabel: st.oCopied==='msg'?'¡Mensaje copiado!':'Copiar mensaje',
       oFirstName: (o.nombre||'').split(' ')[0],
       oWaText: st.oWaText, oWaUrl: st.oWaUrl,
@@ -936,7 +1063,7 @@ class Component extends DCLogic {
         if(!/\d/.test(d.direccion)){ this.setState({oError:'Agregá la altura (el número) de tu dirección.'}); return; }
         if(!/^(\d{4}|[A-Z]\d{4}[A-Z]{3})$/.test(d.cp)){ this.setState({oError:'Revisá el código postal: son 4 números (por ejemplo 5700) o el formato nuevo (por ejemplo D5700ABC).'}); return; }
         const abc='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let code=this.state.o.code;
-        if(!code){ code='AG-'; for(let i=0;i<4;i++) code+=abc[Math.floor(Math.random()*abc.length)]; }
+        if(!code||code.slice(0,2)!==P.pref){ code=P.pref+'-'; for(let i=0;i<4;i++) code+=abc[Math.floor(Math.random()*abc.length)]; }
         const no=setO(Object.assign(d,{code:code,pagador:this.state.o.pagador||d.nombre}),{oStep:2,oError:'',oQty:Number(d.cantidad)||1});
         this.oSave({oStep:2,o:no}); this.goPedido();
       },
@@ -947,12 +1074,9 @@ class Component extends DCLogic {
         const fd=new FormData(form); const pagador=String(fd.get('pagador')||'').replace(/\s+/g,' ').trim();
         if(!pagador){ this.setState({oError:'Escribí a nombre de quién salió el pago.'}); return; }
         if(!fd.get('pagado')){ this.setState({oError:'Marcá la casilla “Ya pagué” cuando hayas hecho el pago.'}); return; }
-        const no=Object.assign({},this.state.o,{pagador:pagador});
-        const text=this.oMessage(no); const url='https://wa.me/'+ORACULO.numero+'?text='+encodeURIComponent(text);
-        try{ window.open(url,'_blank','noopener'); }catch(err){}
-        this.setState({o:no,oStep:3,oError:'',oWaText:text,oWaUrl:url});
-        this.oSave({oStep:3,o:no,oWaText:text,oWaUrl:url}); this.goPedido();
+        this.oSend(Object.assign({},this.state.o,{pagador:pagador,pagado:true}));
       },
+      oAsk: (e)=>{ if(e&&e.preventDefault) e.preventDefault(); this.oSend(Object.assign({},this.state.o,{pagado:false})); },
       oReset: ()=>{ this.setState({oStep:1,o:Object.assign({},O_EMPTY),oQty:1,oError:'',oWaText:'',oWaUrl:''}); this.oSave(null); this.goPedido(); },
       heroVideoRef: this.heroVideoRef,
       autoRef: this.autoRef,
